@@ -8,14 +8,14 @@
       "what": "Desktop app for running AI coding agents"
     },
     {
+      "repo": "lamna",
+      "name": "Lamna",
+      "what": "Desktop shell for Hyprland"
+    },
+    {
       "repo": "fatal-lyrics",
       "name": "Fatal Lyrics",
       "what": "Synced lyrics as Win95 dialogs, with a CRT mode"
-    },
-    {
-      "repo": "SpaceLens",
-      "name": "SpaceLens",
-      "what": "Disk usage treemap for Linux"
     },
     {
       "repo": "alt-r-windows",

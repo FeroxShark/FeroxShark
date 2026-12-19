@@ -1,9 +1,15 @@
 <p align="center">
-  <img src="media/saludo.svg" alt="FeroxShark.exe. Hi, I'm Ferox. I build tools for Linux and AI agent workflows." width="600">
+  <img src="media/saludo.svg" alt="FeroxShark.exe. Hi, I'm Ferox. I build desktop tools and AI agent workflows." width="600">
 </p>
 
 <p align="center">
-  <a href="https://www.feroxshark.com/">feroxshark.com</a> · <a href="https://www.linkedin.com/in/feroxshark/">LinkedIn</a> · <a href="https://twitter.com/Ferox_Shark">X</a>
+  <b>Juan Martín López Granero</b><br>
+  Software Engineering student in Córdoba, Argentina, looking for a first job in IT from March 2027.<br>
+  I build with AI agents: I decide what to make, test it and fix it.
+</p>
+
+<p align="center">
+  <a href="https://www.feroxshark.com/">feroxshark.com</a> · <a href="https://www.linkedin.com/in/feroxshark/">LinkedIn</a>
 </p>
 
 ## Working on
@@ -11,10 +17,10 @@
 <!-- ahora:inicio -->
 | Project | Updated |
 |:--|:--|
+| **[Lamna](https://github.com/FeroxShark/lamna)**<br><sub>Desktop shell for Hyprland</sub> | Dec 19 |
 | **[Trama](https://github.com/FeroxShark/trama)**<br><sub>Desktop app for running AI coding agents</sub> | Dec 19 |
 | **[Fatal Lyrics](https://github.com/FeroxShark/fatal-lyrics)**<br><sub>Synced lyrics as Win95 dialogs, with a CRT mode</sub> | Nov 26 |
 | **[AltR](https://github.com/FeroxShark/alt-r-windows)**<br><sub>Read selected text aloud on Windows</sub> | Nov 19 |
-| **[SpaceLens](https://github.com/FeroxShark/SpaceLens)**<br><sub>Disk usage treemap for Linux</sub> | Jun 12 |
 <!-- ahora:fin -->
 
 ## Projects
@@ -27,7 +33,15 @@ A desktop app that runs a lead agent per project and the workers it delegates to
 
 <a href="https://github.com/FeroxShark/trama"><img src="media/trama/flujo.gif" alt="A task finishes at 74% context, Trama compacts it with a handoff note and the next task starts at 12%" width="100%"></a>
 
-<sub>TypeScript · Electron · Linux</sub>
+<sub>TypeScript · Electron · Windows and Linux</sub>
+
+### [Lamna](https://github.com/FeroxShark/lamna)
+
+<a href="https://github.com/FeroxShark/lamna"><img src="media/lamna/launcher.png" alt="Lamna: the launcher open over a rainy forest wallpaper, listing the apps that match 'fi'" width="100%"></a>
+
+The desktop I use every day: a shell for Hyprland with a pill bar, launcher, notifications, lock screen, wallpapers and its own settings window.
+
+<sub>QML · Quickshell · Linux</sub>
 
 ### [Fatal Lyrics](https://github.com/FeroxShark/fatal-lyrics)
 

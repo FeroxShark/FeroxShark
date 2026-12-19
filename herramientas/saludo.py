@@ -51,7 +51,7 @@ p.append(f'<path d="M{ix-9} {iy+26} l-5 14 l16 -11 z" fill="#fff"/>')
 p.append(texto(BOLD, "i", ix, iy + 15, 44, "#0000c8", "middle")[0])
 tx = X + 118
 p.append(texto(BOLD, "Hi, I'm Ferox.", tx, Y + 104, 40, "#000")[0])
-p.append(texto(REG, "I build tools for Linux", tx, Y + 148, 26, "#000")[0])
+p.append(texto(REG, "I build desktop tools", tx, Y + 148, 26, "#000")[0])
 p.append(texto(REG, "and AI agent workflows.", tx, Y + 182, 26, "#000")[0])
 okw, okh = 132, 42
 okx, oky = X + (DW - okw) // 2, Y + DH - okh - 22
@@ -74,8 +74,8 @@ glitch = f'''<g class="franjas">
 <rect x="{X-6}" y="{Y+70}" width="{DW*0.62:.0f}" height="12" fill="#ff2fd0" opacity=".75"/>
 <rect x="{X+DW*0.35:.0f}" y="{Y+150}" width="{DW*0.6:.0f}" height="8" fill="#2fffa0" opacity=".7"/>
 </g>'''
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="FeroxShark.exe. Hi, I'm Ferox. I build tools for Linux and AI agent workflows.">
-<title>Hi, I'm Ferox. I build tools for Linux and AI agent workflows.</title>
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="FeroxShark.exe. Hi, I'm Ferox. I build desktop tools and AI agent workflows.">
+<title>Hi, I'm Ferox. I build desktop tools and AI agent workflows.</title>
 {estilo}
 <g class="tiembla">{dialogo}</g>
 {glitch}
