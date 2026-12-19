@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.feroxshark.com/">feroxshark.com</a> · <a href="https://www.linkedin.com/in/feroxshark/">LinkedIn</a>
+  <a href="https://www.feroxshark.com/">feroxshark.com</a> · <a href="https://www.feroxshark.com/cv/">CV (in Spanish)</a> · <a href="https://www.linkedin.com/in/feroxshark/">LinkedIn</a>
 </p>
 
 ## Working on
