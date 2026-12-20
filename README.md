@@ -17,10 +17,10 @@
 <!-- ahora:inicio -->
 | Project | Updated |
 |:--|:--|
-| **[Lamna](https://github.com/FeroxShark/lamna)**<br><sub>Desktop shell for Hyprland</sub> | Dec 19 |
+| **[AltR](https://github.com/FeroxShark/alt-r)**<br><sub>Read selected text aloud on Windows and Linux</sub> | Dec 20 |
 | **[Trama](https://github.com/FeroxShark/trama)**<br><sub>Desktop app for running AI coding agents</sub> | Dec 19 |
+| **[Lamna](https://github.com/FeroxShark/lamna)**<br><sub>Desktop shell for Hyprland</sub> | Dec 19 |
 | **[Fatal Lyrics](https://github.com/FeroxShark/fatal-lyrics)**<br><sub>Synced lyrics as Win95 dialogs, with a CRT mode</sub> | Nov 26 |
-| **[AltR](https://github.com/FeroxShark/alt-r-windows)**<br><sub>Read selected text aloud on Windows</sub> | Nov 19 |
 <!-- ahora:fin -->
 
 ## Projects
@@ -59,10 +59,10 @@ Visual disk usage analyzer for Linux: an interactive treemap, plain-language exp
 
 <sub>Tauri · Rust · TypeScript</sub>
 
-### [AltR](https://github.com/FeroxShark/alt-r-windows)
+### [AltR](https://github.com/FeroxShark/alt-r)
 
-<a href="https://github.com/FeroxShark/alt-r-windows"><img src="media/alt-r/overlay.png" alt="AltR reading selected text aloud" width="100%"></a>
+<a href="https://github.com/FeroxShark/alt-r"><img src="media/alt-r/overlay.png" alt="AltR reading selected text aloud" width="100%"></a>
 
-Select any text on Windows, press Ctrl+Alt+R and hear it: edge-tts, any OpenAI-compatible voice, or Piper offline.
+Select any text on Windows or Linux (Hyprland), press Ctrl+Alt+R and hear it: edge-tts, any OpenAI-compatible voice, or Piper offline.
 
-<sub>Python · Windows</sub>
+<sub>Python · Windows and Linux</sub>

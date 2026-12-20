@@ -18,9 +18,9 @@
       "what": "Synced lyrics as Win95 dialogs, with a CRT mode"
     },
     {
-      "repo": "alt-r-windows",
+      "repo": "alt-r",
       "name": "AltR",
-      "what": "Read selected text aloud on Windows"
+      "what": "Read selected text aloud on Windows and Linux"
     }
   ]
 }
