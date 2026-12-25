@@ -17,7 +17,7 @@
 <!-- ahora:inicio -->
 | Project | Updated |
 |:--|:--|
-| **[Trama](https://github.com/FeroxShark/trama)**<br><sub>Desktop app for running AI coding agents</sub> | Dec 24 |
+| **[Trama](https://github.com/FeroxShark/trama)**<br><sub>Desktop app for running AI coding agents</sub> | Dec 25 |
 | **[AltR](https://github.com/FeroxShark/alt-r)**<br><sub>Read selected text aloud on Windows and Linux</sub> | Dec 20 |
 | **[Lamna](https://github.com/FeroxShark/lamna)**<br><sub>Desktop shell for Hyprland</sub> | Dec 19 |
 | **[Fatal Lyrics](https://github.com/FeroxShark/fatal-lyrics)**<br><sub>Synced lyrics as Win95 dialogs, with a CRT mode</sub> | Nov 26 |
